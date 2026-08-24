@@ -1,0 +1,12 @@
+employee_id,employee_name,department,project,skill,skill_level
+E001,Suraj,AI,GraphRAG,Python,Intermediate
+E001,Suraj,AI,GraphRAG,Neo4j,Intermediate
+E001,Suraj,AI,GraphRAG,LangGraph,Intermediate
+E002,Rahul,Data,FraudDetection,Python,Advanced
+E002,Rahul,Data,FraudDetection,Neo4j,Beginner
+E003,Priya,AI,GraphRAG,Python,Advanced
+E003,Priya,AI,GraphRAG,GraphRAG,Advanced
+E004,Amit,Cloud,CloudAutomation,AWS,Advanced
+E004,Amit,Cloud,CloudAutomation,Python,Intermediate
+E005,Neha,AI,AgenticAI,LangGraph,Advanced
+E005,Neha,AI,AgenticAI,AWS,Intermediate
